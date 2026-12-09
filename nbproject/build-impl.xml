@@ -249,7 +249,7 @@ is divided into following sections:
                     <os family="unix"/>
                 </not>
             </and>
-        </condition>
+        </condition>  <istrue value="${do.depend}"/>
         <condition else="false" property="javac.fork">
             <or>
                 <istrue value="${jdkBug6558476}"/>
