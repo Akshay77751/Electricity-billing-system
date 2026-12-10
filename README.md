@@ -1,4 +1,4 @@
-ELECTRICITY BILLING SYSTEM - NetBeans me run kaise kare
+\## How to run - NetBeans me run kaise kare
 
 Is project me MySQL / XAMPP ki zarurat nahi hai.
 Database (H2) project ke andar lib/h2.jar me hi hai. Tables apne aap ban jate hain.
