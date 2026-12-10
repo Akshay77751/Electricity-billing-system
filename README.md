@@ -29,4 +29,9 @@ AGAR ERROR AAYE
 * \# Electricity Billing System
 * 
 * Desktop app in Java Swing with an embedded H2 database.
+* \## Features
+* 
+* \- Admin and customer login
+* \- Add customers and meter info
+* \- Calculate and pay bills
 
