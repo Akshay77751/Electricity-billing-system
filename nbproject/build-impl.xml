@@ -228,7 +228,7 @@ is divided into following sections:
         <property name="excludes" value=""/>
         <property name="do.depend" value="false"/>
         <condition property="do.depend.true">
-          
+            <istrue value="${do.depend}"/>
         </condition>
         <path id="endorsed.classpath.path" path="${endorsed.classpath}"/>
         <condition else="" property="endorsed.classpath.cmd.line.arg" value="-Xbootclasspath/p:'${toString:endorsed.classpath.path}'">
@@ -249,7 +249,7 @@ is divided into following sections:
                     <os family="unix"/>
                 </not>
             </and>
-        </condition>  <istrue value="${do.depend}"/>
+        </condition>
         <condition else="false" property="javac.fork">
             <or>
                 <istrue value="${jdkBug6558476}"/>
