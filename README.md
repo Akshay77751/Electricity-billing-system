@@ -34,4 +34,9 @@ AGAR ERROR AAYE
 * \- Admin and customer login
 * \- Add customers and meter info
 * \- Calculate and pay bills
+* \## Technologies
+* 
+* \- Java Swing
+* \- H2 database (lib/h2.jar)
+* \- NetBeans (Ant)
 
